@@ -1,0 +1,21 @@
+{
+  "name": "rx7-free-key",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RX7 FREE KEY public claim site with ShrinkEarn and private KeyDesk integration",
+  "packageManager": "npm@10.9.9",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "PREVIEW_DEMO=1 WEBDEV_PREVIEW=1 node server.js",
+    "check": "node --check server.js && node --check public/assets/app.js && node --check Tests/server.test.js",
+    "test": "node --test Tests/server.test.js"
+  },
+  "dependencies": {
+    "express": "5.1.0",
+    "express-rate-limit": "8.7.5",
+    "helmet": "8.1.0"
+  }
+}
